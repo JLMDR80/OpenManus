@@ -124,9 +124,64 @@ For unstable version, you also can run:
 python run_flow.py
 ```
 
+## Development Workflow Tools
+
+We provide comprehensive workflow tools to streamline development:
+
+### Quick Setup
+
+```bash
+# Automated environment setup
+python workflow/setup_env.py
+
+# Or using make
+make setup
+```
+
+### Common Tasks
+
+```bash
+# Run tests
+python workflow/tasks.py test
+make test
+
+# Format code
+python workflow/tasks.py format
+make format
+
+# Run all checks
+make dev
+```
+
+### Code Generation
+
+Create new agents and tools with scaffolding:
+
+```bash
+# Create a new agent
+python workflow/scaffold.py agent MyAgent
+
+# Create a new tool
+python workflow/scaffold.py tool my_tool
+```
+
+### Documentation
+
+- **[Developer Guide](workflow/DEVELOPER_GUIDE.md)** - Comprehensive development guide
+- **[Quick Reference](workflow/QUICK_REFERENCE.md)** - Command cheat sheet
+- **[Contributing Guide](CONTRIBUTING.md)** - Contribution guidelines
+- **[Workflow Tools](workflow/README.md)** - Tool documentation
+
 ## How to contribute
 
 We welcome any friendly suggestions and helpful contributions! Just create issues or submit pull requests.
+
+Please read our [Contributing Guide](CONTRIBUTING.md) for detailed instructions on:
+- Setting up your development environment
+- Using workflow tools
+- Writing tests
+- Code quality standards
+- Submitting pull requests
 
 Or contact @mannaandpoem via 📧email: mannaandpoem@gmail.com
 
